@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <script src="calculadora.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora de IMC</h1>
+    </header>
+    <main>
+        <div class="calculadora">
+            <p>Coloque os dados abaixo para obter o valor do seu IMC, índice de massa corporal.</p>
+        <div class="calculadora__texto"> 
+            <label for="altura">Digite a sua altura</label>
+        <input type="number" id="altura" placeholder="Exemplo: 1,72">
+        <label for="peso">Digite o seu peso</label>
+        <input type="number" id="peso">
+        <button class="button" onclick=calculadora()>Calcular IMC</button>
+        <button class="button" onclick=limparCampos() >Calcular novamente</button>
+        </div>
+        <div class="calculadora__texto--final">
+            <p id="resultadoImc">Para homens e mulheres, o valor de IMC considerado dentro do normal fica entre 18,5 e 24,9 kg/m². Resultados abaixo de 18,5 indicam peso abaixo do ideal, enquanto valores acima de 24,9 podem indicar sobrepeso ou obesidade. Essa faixa serve como referência geral, mas a avaliação deve considerar outros fatores, como idade e composição corporal, e é sempre recomendada a interpretação por um profissional de saúde</p>
+        </div>
+        
+        </div>
+    </main>
+</body>
+</html>

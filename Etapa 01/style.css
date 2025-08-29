@@ -1,0 +1,175 @@
+/*Estilização Geral */
+
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+main {
+    margin: 32px;
+}
+
+body {
+    margin: 24px;
+}
+
+/*Estilização do Header */
+
+.header {
+    background: linear-gradient(to right, #a4b68d, #a3c77e);
+    text-align: center;
+    padding: 24px;
+    box-shadow: 0 6px 8px -4px rgba(0,0,0,0.2);
+    color: #FFFFFF;
+    
+}
+
+.header h1 {
+    font-size: 56px;
+}
+
+.header p {
+    font-size: 24px;
+}
+
+.header li {
+    display: inline;
+    text-decoration: none;
+}
+
+.header a:hover {
+    background-color: green;
+
+}
+
+.header a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.texto__imagem {
+    display: flex;
+    gap: 24px;
+}
+
+.texto__imagem img {
+    max-width: 250px;
+    width: 100%;
+}
+
+.texto__imagem p {
+    font-size: 24px;
+}
+
+.texto-inicial {
+    text-align: center;
+    padding: 24px;
+}
+
+.texto-inicial h2 {
+    background-color: #a3c77e;
+    box-shadow: 0 6px 8px -4px rgba(0,0,0,0.2);
+}
+
+.texto-inicial p {
+    padding: 24px 0;
+}
+
+/*Card de Projeto */
+.projetos {
+
+    display: flex;
+    width: 100%;
+    padding: 32px;
+    justify-content: space-around;
+    
+    gap: 50px;
+}
+
+.card {
+    width: 240px;
+    border: 1px solid;
+    border-radius: 24px;
+   text-align: center;
+    padding: 32px;
+}
+
+.card img {
+    width: 64px;
+}
+
+.card h3 {
+    padding-bottom: 14px;
+}
+
+.card p {
+    padding-bottom: 14px;
+}
+
+#contato {
+    text-align: center;
+    padding: 14px;
+}
+
+footer {
+    text-align: center;
+}
+
+@media screen and (max-width: 800px) {
+
+    *{
+        text-align: left;
+    }
+
+    p {
+        font-size: 14px !important;
+        
+    }
+
+    h1 {
+        font-size: 20 !important;
+            }
+
+    h2 {
+        font-size: 16px !important;
+    }
+
+    .texto-inicial {
+        width: 100%;
+        padding: 14px 0;
+    }
+
+    .projetos {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .texto__imagem {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .texto__imagem img {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+    
+
